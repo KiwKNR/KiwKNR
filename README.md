@@ -1,3 +1,5 @@
+<img src="assets/banner.svg" alt="Axiom0x — Kanarat Kaeothong — offensive security" width="100%"/>
+
 # Kanarat Kaeothong · Axiom0x
 
 I break web apps and networks, audit source code for bugs, and run a small CTF team.
@@ -14,9 +16,8 @@ no one would ever send, then writing it up with a PoC that actually runs.
 - **ctf** web / pwn / rev / crypto, player + trainer
 
 <details>
-<summary>Banner and profile badges</summary>
+<summary>Profile badges</summary>
 
-<img src="assets/banner.svg" alt="axiom0x // offensive security" width="840"/>
 
 <a href="https://github.com/KiwKNR">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=34D058&center=true&vCenter=true&width=660&height=42&lines=offensive+security+%2F+pentest%2C+Thailand;i+break+web+apps+and+networks;read+the+source%2C+find+the+bug%2C+write+the+PoC;red+teamer+%40+BMSP+%E2%80%A2+CTF+trainer" alt="what i do"/>
@@ -33,21 +34,25 @@ no one would ever send, then writing it up with a PoC that actually runs.
 
 </details>
 
-## Disclosures
-
-I audit open-source web apps on my own time. Rule I keep: no report goes out without
-a working PoC first, and the fix gets coordinated with the maintainer through a GitHub
-Security Advisory before anything is public.
-
-| CWE | Class | Severity | Status |
-|:--|:--|:-:|:--|
-| CWE-22 | Unauthenticated path traversal | **High** | [CVE-2026-103978](https://github.com/KiwKNR/CVE-2026-103978), GHSA advisory |
-| CWE-434 | Unauthenticated file upload to RCE | **Critical** | reported, fix in progress |
-| CWE-22 | Path traversal in chunked upload, file write to RCE | **High** | [CVE-2026-104826](https://github.com/KiwKNR/CVE-2026-104826), GHSA advisory |
-
-> Repo names stay private until a patch ships. CVE numbers go here once they're assigned.
-
 ## Certifications
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/issuers/tcm-banner.svg" alt="TCM SECURITY" width="100%"/><br/><br/><a href="https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41"><img src="assets/issuers/pjpt.webp" alt="PJPT certification badge" width="100"/></a><br/><strong>PJPT</strong> · Practical Junior Penetration Tester<br/><sub>Issued 23 Dec 2026 · <a href="https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41">Verify credential</a></sub><br/><br/></td>
+<td width="50%" valign="top"><img src="assets/issuers/secops-banner.svg" alt="THE SECOPS GROUP" width="100%"/><br/><br/><strong>CRTeamer</strong> · Certified Red Teamer<br/><strong>CNPen</strong> · Certified Network Pentester<br/><sub>Passed with Merit</sub><br/><br/></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/issuers/cwl-banner.svg" alt="CYBERWARFARE LABS" width="100%"/><br/><br/><strong>CRTA</strong> · Certified Red Team Analyst<br/><strong>WEB-RTA</strong> · Web Red Team Analyst<br/><strong>API-RTA</strong> · API Red Team Analyst<br/><br/></td>
+<td width="50%" valign="top"><img src="assets/issuers/knight-squad-banner.svg" alt="KNIGHT SQUAD ACADEMY" width="100%"/><br/><br/><strong>kWAPTA</strong> · Web App Pentest Apprentice<br/><strong>kAPIPTA</strong> · API Pentest Apprentice<br/><br/></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/issuers/ncsa-banner.svg" alt="NCSA" width="100%"/><br/><br/>Penetration Testing Specialist<br/>Cybersecurity Professional (Advanced)<br/>Cybersecurity Foundation<br/>Cloud Security Standard for Practitioner (TCSAP)<br/><br/></td>
+<td width="50%" valign="top"><img src="assets/issuers/futureskill-banner.svg" alt="FUTURESKILL" width="100%"/><br/><br/>Ethical Hacking &amp; Penetration Testing<br/>Cybersecurity Fundamentals<br/><br/></td>
+</tr>
+</table>
+
+<details>
+<summary>Full certification details</summary>
 
 | Cert | Issuer | Note |
 |:--|:--|:--|
@@ -65,6 +70,22 @@ Security Advisory before anything is public.
 | Cloud Security Standard for Practitioner (TCSAP) | NCSA (สกมช.) | 11 hrs |
 | Ethical Hacking & Penetration Testing | FutureSkill | |
 | Cybersecurity Fundamentals | FutureSkill | |
+
+</details>
+
+## Disclosures
+
+I audit open-source web apps on my own time. Rule I keep: no report goes out without
+a working PoC first, and the fix gets coordinated with the maintainer through a GitHub
+Security Advisory before anything is public.
+
+| CWE | Class | Severity | Status |
+|:--|:--|:-:|:--|
+| CWE-22 | Unauthenticated path traversal | **High** | [CVE-2026-103978](https://github.com/KiwKNR/CVE-2026-103978), GHSA advisory |
+| CWE-434 | Unauthenticated file upload to RCE | **Critical** | reported, fix in progress |
+| CWE-22 | Path traversal in chunked upload, file write to RCE | **High** | [CVE-2026-104826](https://github.com/KiwKNR/CVE-2026-104826), GHSA advisory |
+
+> Repo names stay private until a patch ships. CVE numbers go here once they're assigned.
 
 ## Competitions
 

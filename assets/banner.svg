@@ -1,21 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" font-family="'Fira Code','JetBrains Mono',ui-monospace,Menlo,Consolas,monospace">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#010409"/>
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="838" height="218" rx="10" fill="url(#bg)" stroke="#1f6feb" stroke-opacity="0.35"/>
-  <rect x="1" y="1" width="838" height="34" rx="10" fill="#161b22"/>
-  <rect x="1" y="24" width="838" height="11" fill="#161b22"/>
-  <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
-  <circle cx="42" cy="18" r="5.5" fill="#ffbd2e"/>
-  <circle cx="62" cy="18" r="5.5" fill="#27c93f"/>
-  <text x="420" y="22" fill="#8b949e" font-size="12.5" text-anchor="middle">axiom0x@kali: ~/offsec</text>
-  <text x="26" y="78" font-size="15.5"><tspan fill="#27c93f">axiom0x@kali</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#c9d1d9">$ whoami</tspan></text>
-  <text x="26" y="104" font-size="15.5" fill="#e6edf3">Kanarat "Axiom0x" Kaeothong  ·  offensive security researcher</text>
-  <text x="26" y="140" font-size="15.5"><tspan fill="#27c93f">axiom0x@kali</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#c9d1d9">$ cat focus.txt</tspan></text>
-  <text x="26" y="166" font-size="15.5" fill="#e6edf3">web exploitation  ·  network pentest  ·  active directory  ·  reverse engineering</text>
-  <text x="26" y="202" font-size="15.5"><tspan fill="#27c93f">axiom0x@kali</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#c9d1d9" font-weight="bold">read source · find the bug · ship the PoC</tspan></text>
-  <rect x="505" y="190" width="9" height="16" fill="#27c93f"><animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></rect>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" font-family='ui-monospace, Menlo, Consolas, monospace'>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07120f"/><stop offset=".55" stop-color="#080e18"/><stop offset="1" stop-color="#10162c"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#263447" stroke-opacity=".35"/></pattern><linearGradient id="line"><stop stop-color="#65f5b0"/><stop offset="1" stop-color="#52baff"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="378" rx="20" fill="url(#bg)" stroke="#233a45"/><rect x="1" y="1" width="1198" height="378" rx="20" fill="url(#grid)"/>
+<path d="M28 63H1172" stroke="#253443"/><circle cx="33" cy="33" r="6" fill="#ff6978"/><circle cx="55" cy="33" r="6" fill="#e5bb54"/><circle cx="77" cy="33" r="6" fill="#65f5b0"/>
+<text x="104" y="38" fill="#93a8b4" font-size="14">axiom0x@kali  ~/offsec</text><text x="1168" y="38" text-anchor="end" fill="#65f5b0" font-size="12">SECURITY RESEARCH / TH</text>
+<text x="46" y="108" fill="#65f5b0" font-size="15">$ whoami</text>
+<text x="40" y="190" fill="#eff8fa" font-size="76" font-weight="700" letter-spacing="-4">Axiom<tspan fill="#65f5b0">0x</tspan></text>
+<text x="46" y="225" fill="#a5b8c8" font-size="19">Kanarat Kaeothong</text>
+<text x="46" y="268" fill="#d7e8eb" font-size="17">RED TEAM / WEB EXPLOITATION / ACTIVE DIRECTORY</text>
+<path d="M46 294H670" stroke="url(#line)" stroke-width="2"/>
+<text x="46" y="333" fill="#8fa9b8" font-size="16">read source · find the bug · ship the PoC</text>
+<g transform="translate(790 100)"><path d="M65 55H190V113H300M65 55V210H190V165H300M190 113V165" fill="none" stroke="#294c60" stroke-width="2"/>
+<g fill="#101e2b" stroke="#4faaca"><rect x="0" y="25" width="125" height="64" rx="10"/><rect x="235" y="82" width="125" height="64" rx="10"/><rect x="0" y="180" width="125" height="64" rx="10"/><rect x="235" y="180" width="125" height="64" rx="10"/></g>
+<g fill="#b8e3ec" font-size="15" text-anchor="middle"><text x="62" y="64">WEB / API</text><text x="297" y="121">SOURCE</text><text x="62" y="219">NETWORK</text><text x="297" y="219">AD</text></g><g fill="#65f5b0"><circle cx="190" cy="55" r="5"/><circle cx="190" cy="165" r="5"/><circle cx="190" cy="210" r="5"/></g></g></svg>
