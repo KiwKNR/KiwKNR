@@ -51,6 +51,7 @@ Security Advisory before anything is public.
 
 | Cert | Issuer | Note |
 |:--|:--|:--|
+| [PJPT, Practical Junior Penetration Tester](https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41) | TCM Security | issued 23 Dec 2026 · Credential #205195761 |
 | CRTeamer, Certified Red Teamer | The SecOps Group | passed with Merit (v1.01) |
 | CNPen, Certified Network Pentester | The SecOps Group | passed with Merit |
 | CRTA, Certified Red Team Analyst | CyberWarfare Labs | |
