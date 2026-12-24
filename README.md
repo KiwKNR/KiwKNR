@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Axiom0x — Kanarat Kaeothong — red teamer, security researcher and CTF trainer" width="100%"/>
+<img src="assets/identity/axiom0x-banner.svg" alt="Axiom0x — Kanarat Kaeothong — red teamer, security researcher and CTF trainer" width="100%"/>
 
 # Kanarat Kaeothong · Axiom0x
 
