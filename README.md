@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Axiom0x — Kanarat Kaeothong — offensive security" width="100%"/>
+<img src="assets/banner.svg" alt="Axiom0x — Kanarat Kaeothong — red teamer, security researcher and CTF trainer" width="100%"/>
 
 # Kanarat Kaeothong · Axiom0x
 
@@ -6,31 +6,28 @@ I break web apps and networks, audit source code for bugs, and run a small CTF t
 Currently doing red team work at **BMSP** and teaching cyber-warfare labs for the **Royal
 Thai Navy** on the side.
 
-Day to day I'm in Burp, reading PHP/Python source looking for the thing a dev assumed
-no one would ever send, then writing it up with a PoC that actually runs.
+<p><a href="#selected-work">Selected work</a> · <a href="#certifications">Certifications</a> · <a href="#disclosures">Disclosures</a> · <a href="#security-contact">Security contact</a></p>
 
-`axiom0x@kali:~$ whoami`
+## Selected work
 
-- **role** red teamer / penetration tester
-- **focus** web exploitation, network pentest, AD, privesc
-- **ctf** web / pwn / rev / crypto, player + trainer
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://www.redopsdb.com"><img src="assets/project-sentinel7.svg" alt="SENTINEL-7 CyberRange" width="100%"/></a><br/>Red vs blue training range. Isolated Docker environments, operator toolsets, and a live mission scoreboard.<br/><br/><a href="https://www.redopsdb.com">Explore the range →</a></td>
+<td width="50%" valign="top"><a href="https://elec-ctf-arena.vercel.app"><img src="assets/project-elec-ctf.svg" alt="ELEC CTF Arena" width="100%"/></a><br/>CTF platform for Navy training. Server-side flag checks, a live scoreboard, and new labs daily.<br/><br/><a href="https://elec-ctf-arena.vercel.app">Open the arena →</a></td>
+</tr>
+</table>
 
 <details>
-<summary>Profile badges</summary>
+<summary>Project notes</summary>
 
+- **SENTINEL-7 CyberRange** - red vs blue range I put together with the SENTINEL-7 team
+  for Navy training. Each operator gets an isolated Docker container with a loaded
+  toolset, spins up in a few seconds, live scoreboard for the missions. Live at
+  [redopsdb.com](https://www.redopsdb.com).
 
-<a href="https://github.com/KiwKNR">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=34D058&center=true&vCenter=true&width=660&height=42&lines=offensive+security+%2F+pentest%2C+Thailand;i+break+web+apps+and+networks;read+the+source%2C+find+the+bug%2C+write+the+PoC;red+teamer+%40+BMSP+%E2%80%A2+CTF+trainer" alt="what i do"/>
-</a>
-
-<p>
-<a href="https://github.com/KiwKNR/CVE-2026-103978"><img src="https://img.shields.io/badge/CVE--2026--103978-path%20traversal-critical?style=flat-square" alt="CVE-2026-103978"/></a>
-<a href="https://github.com/KiwKNR/CVE-2026-104826"><img src="https://img.shields.io/badge/CVE--2026--104826-upload%20RCE-critical?style=flat-square" alt="CVE-2026-104826"/></a>
-<img src="https://img.shields.io/badge/daily%20driver-Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali"/>
-<img src="https://img.shields.io/badge/Navy%20Cyber%20Fair%202026-1st%20runner--up-FFD700?style=flat-square&labelColor=1a1a1a" alt="Navy Cyber Fair 2026"/>
-<img src="https://img.shields.io/badge/CVEs%20assigned-2-8957e5?style=flat-square" alt="CVEs assigned"/>
-<img src="https://komarev.com/ghpvc/?username=KiwKNR&style=flat-square&color=34d058&label=profile+views" alt="profile views"/>
-</p>
+- **ELEC CTF Arena** - CTF platform I run for the Navy Electronics Department where I
+  teach. Server-side flag checking (SHA-256), live board, new labs daily. In production
+  at [elec-ctf-arena.vercel.app](https://elec-ctf-arena.vercel.app).
 
 </details>
 
@@ -38,21 +35,21 @@ no one would ever send, then writing it up with a PoC that actually runs.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/issuers/tcm-banner.svg" alt="TCM SECURITY" width="100%"/><br/><br/><a href="https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41"><img src="assets/issuers/pjpt.webp" alt="PJPT certification badge" width="100"/></a><br/><strong>PJPT</strong> · Practical Junior Penetration Tester<br/><sub>Issued 23 Dec 2026 · <a href="https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41">Verify credential</a></sub><br/><br/></td>
-<td width="50%" valign="top"><img src="assets/issuers/secops-banner.svg" alt="THE SECOPS GROUP" width="100%"/><br/><br/><strong>CRTeamer</strong> · Certified Red Teamer<br/><strong>CNPen</strong> · Certified Network Pentester<br/><sub>Passed with Merit</sub><br/><br/></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="assets/issuers/cwl-banner.svg" alt="CYBERWARFARE LABS" width="100%"/><br/><br/><strong>CRTA</strong> · Certified Red Team Analyst<br/><strong>WEB-RTA</strong> · Web Red Team Analyst<br/><strong>API-RTA</strong> · API Red Team Analyst<br/><br/></td>
-<td width="50%" valign="top"><img src="assets/issuers/knight-squad-banner.svg" alt="KNIGHT SQUAD ACADEMY" width="100%"/><br/><br/><strong>kWAPTA</strong> · Web App Pentest Apprentice<br/><strong>kAPIPTA</strong> · API Pentest Apprentice<br/><br/></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="assets/issuers/ncsa-banner.svg" alt="NCSA" width="100%"/><br/><br/>Penetration Testing Specialist<br/>Cybersecurity Professional (Advanced)<br/>Cybersecurity Foundation<br/>Cloud Security Standard for Practitioner (TCSAP)<br/><br/></td>
-<td width="50%" valign="top"><img src="assets/issuers/futureskill-banner.svg" alt="FUTURESKILL" width="100%"/><br/><br/>Ethical Hacking &amp; Penetration Testing<br/>Cybersecurity Fundamentals<br/><br/></td>
+<td width="23%" align="center"><a href="https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41"><img src="assets/issuers/pjpt.webp" alt="TCM Security PJPT badge" width="140"/></a></td>
+<td><img src="assets/issuers/tcm-banner.svg" alt="TCM Security" width="400"/><br/><strong>Practical Junior Penetration Tester (PJPT)</strong><br/>TCM Security · Issued 23 Dec 2026<br/><sub>Credential #205195761 · No expiration</sub><br/><br/><a href="https://certified.tcm-sec.com/56ac1bad-5e7d-4f26-a290-b4566c440989?key=6879dd424da20537c37ec74418b1dac2bbe1ee0588ee3a04ab3d89dd28bd8b41">Verify PJPT credential →</a></td>
 </tr>
 </table>
 
+<table>
+<tr><td width="38%"><img src="assets/issuers/secops-banner.svg" alt="The SecOps Group" width="100%"/></td><td><strong>CRTeamer · CNPen</strong><br/><sub>Passed with Merit</sub></td></tr>
+<tr><td width="38%"><img src="assets/issuers/cwl-banner.svg" alt="CyberWarFare Labs" width="100%"/></td><td><strong>CRTA · WEB-RTA · API-RTA</strong></td></tr>
+<tr><td width="38%"><img src="assets/issuers/knight-squad-banner.svg" alt="Knight Squad Academy" width="100%"/></td><td><strong>kWAPTA · kAPIPTA</strong></td></tr>
+<tr><td width="38%"><img src="assets/issuers/ncsa-banner.svg" alt="NCSA" width="100%"/></td><td><strong>Penetration Testing · Cybersecurity · Cloud</strong></td></tr>
+<tr><td width="38%"><img src="assets/issuers/futureskill-banner.svg" alt="FutureSkill" width="100%"/></td><td><strong>Ethical Hacking · Security Fundamentals</strong></td></tr>
+</table>
+
 <details>
-<summary>Full certification details</summary>
+<summary>All certifications, full names and details</summary>
 
 | Cert | Issuer | Note |
 |:--|:--|:--|
@@ -96,37 +93,13 @@ Hands-on cyber operations
 contest hosted by the Royal Thai Navy Directorate of Communications and IT. Writeups for the
 challenges I solved are in [NAVY-CYBER-FAIR-2026-Writeups](https://github.com/KiwKNR/NAVY-CYBER-FAIR-2026-Writeups).
 
-## Stuff I've built
-
-- **SENTINEL-7 CyberRange** - red vs blue range I put together with the SENTINEL-7 team
-  for Navy training. Each operator gets an isolated Docker container with a loaded
-  toolset, spins up in a few seconds, live scoreboard for the missions. Live at
-  [redopsdb.com](https://www.redopsdb.com).
-
-- **ELEC CTF Arena** - CTF platform I run for the Navy Electronics Department where I
-  teach. Server-side flag checking (SHA-256), live board, new labs daily. In production
-  at [elec-ctf-arena.vercel.app](https://elec-ctf-arena.vercel.app).
-
 <details>
-<summary>Repository cards</summary>
+<summary>How I work, testing scope and tools</summary>
 
-[![Pentest Vault](https://github-readme-stats.vercel.app/api/pin/?username=KiwKNR&repo=Pentest-Vault&theme=dark&hide_border=true)](https://github.com/KiwKNR/Pentest-Vault)
-[![CTF Vault](https://github-readme-stats.vercel.app/api/pin/?username=KiwKNR&repo=CTF-Vault&theme=dark&hide_border=true)](https://github.com/KiwKNR/CTF-Vault)
+Day to day I'm in Burp, reading PHP/Python source looking for the thing a dev assumed
+no one would ever send, then writing it up with a PoC that actually runs.
 
-</details>
-
-## Tools I live in
-
-Burp Suite, nmap, Metasploit, Wireshark, Ghidra, sqlmap, ffuf, gobuster, httpx,
-subfinder, katana, gitleaks, trufflehog, BloodHound, gdb (gef/pwndbg).
-
-Mostly Kali,
-some Parrot and Arch.
-
-Scripting in Python and Bash, bit of C and Go, PowerShell when
-the target's Windows.
-
-## What I test
+### What I test
 
 Web is home turf: SQLi, XSS, SSRF, IDOR, auth bypass, file upload, SSTI, deser. APIs
 too (BOLA/IDOR, broken auth, mass assignment, JWT).
@@ -145,6 +118,19 @@ BloodHound). Then privesc and post-ex once I'm in.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KiwKNR/KiwKNR/output/github-snake-dark.svg">
   <img alt="contribution snake" src="https://raw.githubusercontent.com/KiwKNR/KiwKNR/output/github-snake-dark.svg">
 </picture>
+
+</details>
+
+### Tools I live in
+
+Burp Suite, nmap, Metasploit, Wireshark, Ghidra, sqlmap, ffuf, gobuster, httpx,
+subfinder, katana, gitleaks, trufflehog, BloodHound, gdb (gef/pwndbg).
+
+Mostly Kali,
+some Parrot and Arch.
+
+Scripting in Python and Bash, bit of C and Go, PowerShell when
+the target's Windows.
 
 </details>
 
